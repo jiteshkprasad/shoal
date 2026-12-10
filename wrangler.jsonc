@@ -1,0 +1,11 @@
+{
+  "name": "jitesh-app-shoal",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "build": { "command": "npm run build" },
+  "assets": { "directory": "./dist", "not_found_handling": "none" },
+  "routes": [
+    { "pattern": "shoal.jitesh.app", "custom_domain": true }
+  ]
+}
